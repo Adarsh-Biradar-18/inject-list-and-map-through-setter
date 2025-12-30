@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
+	<bean id="studentBean" class="demo.Student">
+	<property name="name" value="GaganVDeveloper"></property>
+		<property name="subject">
+			<list>
+				<value>Math</value>
+				<value>Science</value>
+				<value>English</value>
+			</list>
+		</property>
+		<property name="marks">
+			<map>
+				<entry key="Math" value="90"></entry>
+				<entry key="Science" value="98"></entry>
+				<entry key="English" value="99"></entry>
+			</map>
+		</property>
+	</bean>
+
+
+</beans>
